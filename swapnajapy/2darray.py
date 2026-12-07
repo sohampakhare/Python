@@ -7,8 +7,16 @@ marks=np.array([
     [85,53,25,63],
 ])
 
-print(marks)
-print(marks.ndim)
-print(marks.shape)
-print(marks.size)
-print(marks.dtype)
+# print(marks)
+# print(marks.ndim)
+# print(marks.shape)
+# print(marks.size)
+# print(marks.dtype)
+
+#indexing an dslicing
+
+print(marks[0])#marksof first student
+print(marks[:,1]) #marks of second  subject
+print(marks[1,2])#marks of second student third subject
+print(marks[0:2,:])#marks of 
+
