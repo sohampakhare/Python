@@ -35,3 +35,9 @@ print(marks.sum())
 print(marks.mean())
 print(marks.min())
 print(marks.max())
+
+#axis oprations
+
+
+print(marks.mean(axis=0)) #subject wise average
+print(marks.mean(axis=1))#subject wise average
