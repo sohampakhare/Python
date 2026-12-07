@@ -20,3 +20,10 @@ print(marks[:,1]) #marks of second  subject
 print(marks[1,2])#marks of second student third subject
 print(marks[0:2,:])#marks of 
 
+
+#matematical operation
+
+print(marks+5)
+print(marks *2 )
+print(marks-10)
+print(marks/2)
