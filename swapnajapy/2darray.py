@@ -27,3 +27,11 @@ print(marks+5)
 print(marks *2 )
 print(marks-10)
 print(marks/2)
+
+
+#aggregation funtions
+
+print(marks.sum())
+print(marks.mean())
+print(marks.min())
+print(marks.max())
