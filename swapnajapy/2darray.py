@@ -31,7 +31,7 @@ print(marks/2)
 
 #aggregation funtions
 
-print(marks.sum())
+# print(marks.sum())
 print(marks.mean())
 print(marks.min())
 print(marks.max())
