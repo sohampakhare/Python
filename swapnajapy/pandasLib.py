@@ -36,3 +36,10 @@ print(marks)
 marks=pd.Series([23,44,55,66,84],["soham","om","sam","manii","priya"])
 print(marks)
 
+#series operations
+
+print(marks.mean())
+print(marks.max())
+print(marks.min())
+print(marks.count())
+print(marks.sum())
