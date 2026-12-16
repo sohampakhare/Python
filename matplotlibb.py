@@ -64,3 +64,19 @@ print("Student average:", std_avg)
 
 
 #multipal line plot
+
+plt.plot(sub,marks[0],marker="o",label="pri")
+plt.plot(sub,marks[1],marker="s",label="vai")
+plt.plot(sub,marks[2],marker="^",label="ath")
+plt.plot(sub,marks[3],marker="d",label="shi")
+plt.plot(sub,marks[4],marker="*",label="abilasha")
+
+plt.title("subject wise student performance")
+plt.xlabel("students")
+plt.ylabel("marks")
+
+plt.ylim(0,100)
+plt.legend()
+plt.grid(True)
+plt.show()
+
