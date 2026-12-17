@@ -57,3 +57,18 @@ category_qty = df.groupby("Category")["Quantity"].sum()
 # plt.ylabel(" Revenure")
 # plt.grid(True)
 # plt.show()
+
+
+
+##line plot- revenue by order
+plt.plot(
+    df["OrderID"],
+    df["Revenue"],
+    color="green",
+    marker="*",
+)
+plt.title(" revenue across orders")
+plt.xlabel(" Order id")
+plt.ylabel(" Revenure")
+plt.grid(False)
+plt.show()
