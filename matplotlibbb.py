@@ -72,3 +72,9 @@ plt.xlabel(" Order id")
 plt.ylabel(" Revenure")
 plt.grid(False)
 plt.show()
+
+#extract total bill and tip as numpy array
+#detect missing values in tip an dtotal bill
+#fill missing tip wirh the median
+#rank customer by tip percentage
+#scattter plot :total bill vs tip
