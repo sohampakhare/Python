@@ -30,16 +30,30 @@ category_qty = df.groupby("Category")["Quantity"].sum()
 # plt.show()
 
 
-#Histo gram 
-plt.hist(
-    df["Price"],
-    bins=6,
-    color="Orange",
-    edgecolor="green"
+# #Histo gram 
+# plt.hist(
+#     df["Price"],
+#     bins=6,
+#     color="Orange",
+#     edgecolor="green"
 
-)
+# )
 
-plt.title("Distribuyion of product price")
-plt.xlabel("producr price")
-plt.ylabel("nO of product")
-plt.show()
+# plt.title("Distribuyion of product price")
+# plt.xlabel("producr price")
+# plt.ylabel("nO of product")
+# plt.show()
+
+#scatter plot
+
+# plt.scatter(
+#     df["Quantity"],
+#     df["Revenue"],
+#     color="green",
+#     s=80
+# )
+# plt.title(" Quantity vs revenue")
+# plt.xlabel(" Quantgity")
+# plt.ylabel(" Revenure")
+# plt.grid(True)
+# plt.show()
