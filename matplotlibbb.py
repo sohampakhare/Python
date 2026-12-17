@@ -28,3 +28,18 @@ category_qty = df.groupby("Category")["Quantity"].sum()
 # )
 
 # plt.show()
+
+
+#Histo gram 
+plt.hist(
+    df["Price"],
+    bins=6,
+    color="Orange",
+    edgecolor="green"
+
+)
+
+plt.title("Distribuyion of product price")
+plt.xlabel("producr price")
+plt.ylabel("nO of product")
+plt.show()
